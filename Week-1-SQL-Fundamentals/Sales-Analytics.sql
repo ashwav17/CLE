@@ -1,21 +1,4 @@
 -- CLE Week 1 – SQL Fundamentals | Aadhyansh Sharma
--- Sales Analytics mini-project: PLANNED / PENDING VERIFICATION
--- PostgreSQL | Expected dataset: Northwind
---
--- Retained from the supplied ZIP and reviewed for apparent SQL logic/syntax.
--- These statements have NOT been executed in this repository update.
--- The uploaded ZIP did not include the Northwind dump/data. Verify the
--- actual schema and column names before running.
---
--- Expected tables/columns are described in the adjacent README.md.
---
--- Northwind Sales Analytics
--- Database: PostgreSQL
--- Dataset: Northwind
---
--- Revenue includes the order-detail discount:
--- unit_price * quantity * (1 - discount)
-
 -- Q1. Top 10 customers by revenue
 SELECT
     c.company_name,
